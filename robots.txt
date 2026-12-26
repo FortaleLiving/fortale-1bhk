@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fortaleliving1bhk.pinakaplay.cloud/sitemap.xml
